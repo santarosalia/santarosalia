@@ -104,6 +104,6 @@
 
 <div align="center">
 
-이메일: mdc@kakao.com · 포트폴리오: <a href="https://lunatic.monster">lunatic.monster</a> · LinkedIn: <a href="https://www.linkedin.com/in/santa93">in/santa93</a>
+이메일: mdc@kakao.com · 포트폴리오: <a href="https://lunatic.monster">lunatic.monster</a> · LinkedIn: <a href="https://www.linkedin.com/in/santa93">in/santa93</a> · 기술 블로그: <a href="https://7-7-7.tistory.com">7-7-7.tistory.com</a>
 
 </div>
